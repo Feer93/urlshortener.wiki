@@ -2,7 +2,7 @@
 
 Hay diferentes tipos de métricas según los usos, las cuales siguen la documentación descrita en
 https://docs.spring.io/spring-boot/docs/current/reference/html/actuator.html#actuator.metrics.endpoint
-teniendo en cuenta que el endpoint es en nuestra aplicación `/metrics` y no `/actuator/metrics`
+teniendo en cuenta que el endpoint es en nuestra aplicación `/metrics` y no `/actuator/metrics`.
 
 Las métricas presentes son las siguientes:
 - Todas las métricas por defecto del actuator, las cuales están en la documentación del actuator también
