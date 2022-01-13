@@ -17,9 +17,9 @@ un tag llamado "type" para dividir esta métrica según el tipo de acción que p
 ejemplo de uso sería acceder a `/metrics/user.action?tag=type:qrUsed`, dónde se mostrará la información de la
 métrica "qrUsed". Esta métrica se basa en contadores.
 
-- Una métrica que sirve para registrar los clicks de los usuarios URL especificas mediante /metrics/user.click.hash
+- Una métrica que sirve para registrar los clicks de los usuarios URL especificas mediante `/metrics/user.click.hash`
 y que tiene un tag llamado "hash" para indicar el hash de la URL recortada del que se quiere recuperar información. Un
-Por ejemplo de uso sería acceder a /metrics/user.click.hash?tag=hash:<hash> , dónde se mostrará la información de
+Por ejemplo de uso sería acceder a `/metrics/user.click.hash?tag=hash:<hash>` , dónde se mostrará la información de
 la métrica para el hash introducido. Esta metrica se basa en contadores.
 
 - Una métrica para registrar la longitud de la última URL a recortar en `/metrics/shortener.last.url.length`.
