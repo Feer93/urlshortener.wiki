@@ -7,7 +7,7 @@ Una vez se realizó el escalado de nuestro controlador, se pasó a comprobar que
 Para probar el balanceador de carga se debe instalar Node.js, cualquier versión debería funcionar bien, y se deben instalar los paquetes y con `npm install`. El respositorio donde reside el código de testing se encuentra en el Github del jefe del proyecto, para acceder a este se puede hacer a traves de este [enlace](https://github.com/Feer93/testeadorCarga).
 
 1. Para probarlo se debe clonar el repositorio en tu maquina: `git clone https://github.com/Feer93/testeadorCarga.git`
-2. Se debe instalar si no está instalado.
+2. Se debe instalar Node.js si este no está instalado.
 3. Ejecutar `npm install`.
 4. Ejecutar `npm start`
 
