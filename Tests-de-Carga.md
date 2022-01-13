@@ -13,4 +13,4 @@ Para probar el balanceador de carga se debe instalar Node.js, cualquier versión
 5. Ejecutar `npm start`
 
 #Alternativas
-Si no se desea ejecutar el código, se dispone de un vídeo de prueba, en el que se muestra desde la perspectiva de cliente cómo recibe las peticiones y en cuanto tiempo [Vídeo de ejemplo actuando como cliente](https://www.youtube.com/watch?v=aW6Rcm9ycgk).
+Si no se desea ejecutar el código, se dispone de un vídeo de prueba, en el que se muestra desde la perspectiva de cliente cómo recibe las peticiones y en cuanto tiempo [Vídeo de ejemplo actuando como cliente](https://www.youtube.com/watch?v=6e8irT_boDk).
