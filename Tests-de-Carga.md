@@ -1,6 +1,6 @@
 # ¿Cómo se ha comprobado que nuestra web era escalable?
 
-Una vez se realizó el escalado de nuestro controlador, se pasó a comprobar que la aplicación soportaba cargas elevadas de trabajo y que podía responder a todas estas en un tiempo razonable. Para llevar a cabo esta tarea se ha utilizado Node y en concreto las librerías Axios, un cliente http basado en promises, para realizar las peticiones al endpoint de nuestro servicio y Faker, una librería que permite generar URLs aleatorias.
+>  Una vez se realizó el escalado de nuestro controlador, se pasó a comprobar que la aplicación soportaba cargas elevadas de trabajo y que podía responder a todas estas en un tiempo razonable. Para llevar a cabo esta tarea se ha utilizado Node y en concreto las librerías Axios, un cliente http basado en promises, para realizar las peticiones al endpoint de nuestro servicio y Faker, una librería que permite generar URLs aleatorias.
 
 ## ¿Dónde se encuentra el balanceador de carga y cómo probarlo?
 
