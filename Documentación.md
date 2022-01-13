@@ -1,5 +1,3 @@
-# Documentación
-
 ## Documentación métricas
 
 Hay diferentes tipos de métricas según los usos, las cuales siguen la documentación descrita en
